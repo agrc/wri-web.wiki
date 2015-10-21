@@ -7,12 +7,16 @@ _We will begin every Wednesday at 9AM._
   * Run DB compare tool to ensure they are identical
   * Notify team of success [DBA]
 1. Run Map Service Updates
+  * If needed build and deploy [wri-web](https://github.com/agrc/wri-web) 
+      * [ ] update web app version via `grunt bump` 
+      * [ ] build and copy files to dts project via `grunt build-stage and grunt deploy`. 
+      * [ ] commit web app changes to dts subversion via `git add --all` and `git svn dcommit`
   * [ ] If needed, run [wri-db ETL scripts](https://github.com/agrc/wri-db)
   * [ ] If needed, publish [wri-webapi](https://github.com/agrc/wri-webapi) in release configuration.
   * If needed, publish map services.
-      * [ ] `Features`
-      * [ ] `Projects`
-      * [ ] `Reference`
+      * [ ] Features
+      * [ ] Projects
+      * [ ] Reference
   * [ ] If needed, publish [ZipToGraphics](https://github.com/agrc/wri-web/tree/master/scripts/ZipToGraphics)
   * [ ] Notify team of success [AGRC]
 1. Deploy Subversion Changes
