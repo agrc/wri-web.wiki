@@ -21,6 +21,7 @@ _We will begin every Wednesday at 9AM._
      * [ ] [ZipToGraphics](https://github.com/agrc/wri-web/tree/master/scripts/)
      * [ ] [Summary Report](https://github.com/agrc/wri-web/tree/master/scripts)
      * [ ] [Download](https://github.com/agrc/wri-web/tree/master/scripts/download)
+     * [ ] [Print](https://github.com/agrc/wri-web/tree/master/maps/PrintTemplates)
   * [ ] Notify team of success [AGRC]
 1. Deploy Subversion Changes
   * Notify team of success [DTS]
