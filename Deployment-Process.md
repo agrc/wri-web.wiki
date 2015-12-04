@@ -17,6 +17,9 @@ _We will begin every Wednesday at 9AM._
       * [ ] Features
       * [ ] Projects
       * [ ] Reference
+      * [ ] UtahPLSS
+        * Levels 10 - 19
+        * Cache 10-17 then set to dynamic cache
   * If needed, publish gp services.
      * [ ] [ZipToGraphics](https://github.com/agrc/wri-web/tree/master/scripts/)
      * [ ] [Summary Report](https://github.com/agrc/wri-web/tree/master/scripts)
