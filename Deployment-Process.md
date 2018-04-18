@@ -9,8 +9,8 @@ _We will begin every Wednesday at 9AM._
 1. Run Map Service Updates
   * If needed build and deploy [wri-web](https://github.com/agrc/wri-web) 
       * [ ] update web app version via `grunt bump` 
-      * [ ] build and copy files to dts project via `grunt build-stage and grunt deploy`. 
-      * [ ] commit web app changes to dts subversion via `git add --all` and `git svn dcommit`
+      * [ ] build and copy files to dts project via `grunt build-prod and grunt deploy`. 
+      * [ ] commit web app changes to dts gitlab via `git add --all` and `git commit`
   * [ ] If needed, run [wri-db ETL scripts](https://github.com/agrc/wri-db)
   * [ ] If needed, publish [wri-webapi](https://github.com/agrc/wri-webapi) in release configuration.
   * If needed, publish map services.
